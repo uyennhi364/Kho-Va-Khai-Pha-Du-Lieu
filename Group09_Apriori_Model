@@ -1,0 +1,57 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.67 -D 0.05 -U 1.0 -M 0.09 -S -1.0 -c -1
+Relation:     market_weka_apriori
+Instances:    464
+Attributes:   22
+              Bread
+              Honey
+              Bacon
+              Toothpaste
+              Banana
+              Apple
+              Hazelnut
+              Cheese
+              Meat
+              Carrot
+              Cucumber
+              Onion
+              Milk
+              Butter
+              ShavingFoam
+              Salt
+              Flour
+              HeavyCream
+              Egg
+              Olive
+              Shampoo
+              Sugar
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.09 (42 instances)
+Minimum metric <confidence>: 0.67
+Number of cycles performed: 19
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 22
+
+Size of set of large itemsets L(2): 231
+
+Size of set of large itemsets L(3): 713
+
+Size of set of large itemsets L(4): 1
+
+Best rules found:
+
+ 1. Banana=t Cheese=t Butter=t 53 ==> Bacon=t 42    <conf:(0.79)> lift:(1.84) lev:(0.04) [19] conv:(2.51)
+ 2. Bacon=t Banana=t Butter=t 56 ==> Cheese=t 42    <conf:(0.75)> lift:(1.69) lev:(0.04) [17] conv:(2.08)
+ 3. Bacon=t Onion=t 87 ==> Banana=t 61    <conf:(0.7)> lift:(1.56) lev:(0.05) [22] conv:(1.78)
+ 4. ShavingFoam=t Olive=t 80 ==> Banana=t 55    <conf:(0.69)> lift:(1.53) lev:(0.04) [19] conv:(1.7)
+ 5. Banana=t Butter=t 83 ==> Bacon=t 56    <conf:(0.67)> lift:(1.57) lev:(0.04) [20] conv:(1.69)
+ 6. Butter=t ShavingFoam=t 88 ==> Bacon=t 59    <conf:(0.67)> lift:(1.56) lev:(0.05) [21] conv:(1.67)
+
